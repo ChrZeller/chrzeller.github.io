@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/tabular-foundation-models/index.html",
       "/posts/transfer-learning/index.html",
       "/posts/post-with-code/index.html",
       "/posts/welcome/index.html"
