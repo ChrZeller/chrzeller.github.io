@@ -1,0 +1,34 @@
+---
+title: "An Introduction to Foundation Models for Tabular Data"
+description: "How a pretrained model uses labeled rows to make predictions on a new table, illustrated with a rental example."
+author: "Christian Zeller"
+date: "2026-10-03"
+categories: [foundation models, tabular data]
+---
+
+Suppose you have a spreadsheet of apartments with their floor area, neighborhood, and monthly rent. A new apartment comes along, and you want to estimate its rent. A common approach is to fit a gradient-boosted tree model on the historical listings. A tabular foundation model offers another way to start. You give a pretrained model the historical rows and the new listing, and it uses those examples to make a prediction.
+
+## How a table becomes the context
+
+Imagine that these are three rows from the historical data, followed by the apartment you want to price.
+
+| Floor area (m²) | Neighborhood | Monthly rent (€) |
+|----------------:|:-------------|-----------------:|
+| 45 | Westend | 1,050 |
+| 62 | Westend | 1,320 |
+| 58 | Schwabing | 1,450 |
+| 55 | Westend | ? |
+
+The known rents are the *labels*. The model sees them alongside the floor areas and neighborhoods of the historical apartments. For the new apartment, it sees the same features with the rent left blank. This is **in-context learning**. The labeled rows guide the prediction while the model's pretrained weights stay fixed. Predicting a rent is a regression task. Predicting whether an apartment will be rented within 30 days is a classification task.
+
+## What does the model learn beforehand?
+
+During pretraining, models such as TabPFN practice on many different synthetic tables. Some target values are hidden, and the model learns to predict them from the features and the rows with known targets. The tables vary in how the features relate to the target, so the model learns to use the examples in each new table to work out which patterns matter. The same pretrained model can then be applied to a rental dataset or to a table with entirely different columns. [Hollmann et al. (2025), *Nature*](https://www.nature.com/articles/s41586-024-08328-6)
+
+TabPFN is one example. TabICLv2 also supports classification and regression and was designed to handle larger tables efficiently. [Qu et al. (2026), *ICML*](https://proceedings.mlr.press/v306/qu26a.html)
+
+## When is it worth trying?
+
+A small labeled dataset is a good starting point. For the rental example, you could give the foundation model older listings as context and fit a gradient-boosted tree model on those same listings. Test both on newer listings and compare their mean absolute error, or how far off their predictions are on average, in euros. A chronological split reflects how the model would actually be used to price future listings.
+
+As the table grows, supplying more rows as context can increase prediction time and memory use. Measure both on the hardware you plan to use. The appeal is that you can get a first set of predictions with a pretrained model and then use the same held-out data to decide which approach works best for your table.

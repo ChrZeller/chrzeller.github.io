@@ -123,7 +123,7 @@
     "href": "index.html",
     "title": "The Digital Economist 👋",
     "section": "",
-    "text": "Unlocking the Potential of Transfer Learning in Computer Vision: Doing More with Less Data\n\n\n\n\n\n\n\ndeep learning\n\n\ncomputer vision\n\n\nfoundation models\n\n\n\n\n\n\n\n\n\n\n\nMay 18, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nStatistical Doppelgängers: How Synthetic Control Clones Can Answear Causal Questions\n\n\n\n\n\n\n\nnews\n\n\ncausal inference\n\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nMar 17, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nCode, Connect, and Convey\n\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nJan 14, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\nNo matching items"
+    "text": "An Introduction to Foundation Models for Tabular Data\n\n\n\n\n\n\n\nfoundation models\n\n\ntabular data\n\n\n\n\nHow a pretrained model uses labeled rows to make predictions on a new table, illustrated with a rental example.\n\n\n\n\n\n\nOct 3, 2026\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nUnlocking the Potential of Transfer Learning in Computer Vision: Doing More with Less Data\n\n\n\n\n\n\n\ndeep learning\n\n\ncomputer vision\n\n\nfoundation models\n\n\n\n\n\n\n\n\n\n\n\nMay 18, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nStatistical Doppelgängers: How Synthetic Control Clones Can Answear Causal Questions\n\n\n\n\n\n\n\nnews\n\n\ncausal inference\n\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nMar 17, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nCode, Connect, and Convey\n\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nJan 14, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/transfer-learning/index.html",
@@ -166,5 +166,33 @@
     "title": "Unlocking the Potential of Transfer Learning in Computer Vision: Doing More with Less Data",
     "section": "",
     "text": "Transfer learning in computer vision is a powerful technique that enables the creation of sophisticated, high-performing models without the traditional requirement of large datasets. Its versatility and efficiency open up a plethora of applications, making advanced computer vision more accessible and practical across various industries and domains."
+  },
+  {
+    "objectID": "posts/tabular-foundation-models/index.html",
+    "href": "posts/tabular-foundation-models/index.html",
+    "title": "An Introduction to Foundation Models for Tabular Data",
+    "section": "",
+    "text": "Suppose you have a spreadsheet of apartments with their floor area, neighborhood, and monthly rent. A new apartment comes along, and you want to estimate its rent. A common approach is to fit a gradient-boosted tree model on the historical listings. A tabular foundation model offers another way to start. You give a pretrained model the historical rows and the new listing, and it uses those examples to make a prediction."
+  },
+  {
+    "objectID": "posts/tabular-foundation-models/index.html#how-a-table-becomes-the-context",
+    "href": "posts/tabular-foundation-models/index.html#how-a-table-becomes-the-context",
+    "title": "An Introduction to Foundation Models for Tabular Data",
+    "section": "How a table becomes the context",
+    "text": "How a table becomes the context\nImagine that these are three rows from the historical data, followed by the apartment you want to price.\n\n\n\nFloor area (m²)\nNeighborhood\nMonthly rent (€)\n\n\n\n\n45\nWestend\n1,050\n\n\n62\nWestend\n1,320\n\n\n58\nSchwabing\n1,450\n\n\n55\nWestend\n?\n\n\n\nThe known rents are the labels. The model sees them alongside the floor areas and neighborhoods of the historical apartments. For the new apartment, it sees the same features with the rent left blank. This is in-context learning. The labeled rows guide the prediction while the model’s pretrained weights stay fixed. Predicting a rent is a regression task. Predicting whether an apartment will be rented within 30 days is a classification task."
+  },
+  {
+    "objectID": "posts/tabular-foundation-models/index.html#what-does-the-model-learn-beforehand",
+    "href": "posts/tabular-foundation-models/index.html#what-does-the-model-learn-beforehand",
+    "title": "An Introduction to Foundation Models for Tabular Data",
+    "section": "What does the model learn beforehand?",
+    "text": "What does the model learn beforehand?\nDuring pretraining, models such as TabPFN practice on many different synthetic tables. Some target values are hidden, and the model learns to predict them from the features and the rows with known targets. The tables vary in how the features relate to the target, so the model learns to use the examples in each new table to work out which patterns matter. The same pretrained model can then be applied to a rental dataset or to a table with entirely different columns. Hollmann et al. (2025), Nature\nTabPFN is one example. TabICLv2 also supports classification and regression and was designed to handle larger tables efficiently. Qu et al. (2026), ICML"
+  },
+  {
+    "objectID": "posts/tabular-foundation-models/index.html#when-is-it-worth-trying",
+    "href": "posts/tabular-foundation-models/index.html#when-is-it-worth-trying",
+    "title": "An Introduction to Foundation Models for Tabular Data",
+    "section": "When is it worth trying?",
+    "text": "When is it worth trying?\nA small labeled dataset is a good starting point. For the rental example, you could give the foundation model older listings as context and fit a gradient-boosted tree model on those same listings. Test both on newer listings and compare their mean absolute error, or how far off their predictions are on average, in euros. A chronological split reflects how the model would actually be used to price future listings.\nAs the table grows, supplying more rows as context can increase prediction time and memory use. Measure both on the hardware you plan to use. The appeal is that you can get a first set of predictions with a pretrained model and then use the same held-out data to decide which approach works best for your table."
   }
 ]
