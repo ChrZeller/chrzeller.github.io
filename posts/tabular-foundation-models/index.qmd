@@ -4,6 +4,8 @@ description: "How a pretrained model uses labeled rows to make predictions on a 
 author: "Christian Zeller"
 date: "2026-10-03"
 categories: [foundation models, tabular data]
+image: "thumbnail.jpg"
+image-alt: "Three blue glass tables with one highlighted green cell"
 ---
 
 Suppose you have a spreadsheet of apartments with their floor area, neighborhood, and monthly rent. A new apartment comes along, and you want to estimate its rent. A common approach is to fit a gradient-boosted tree model on the historical listings. A tabular foundation model offers another way to start. You give a pretrained model the historical rows and the new listing, and it uses those examples to make a prediction.
