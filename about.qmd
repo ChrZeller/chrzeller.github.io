@@ -22,36 +22,42 @@ about:
       href: https://huggingface.co/ChrZeller   
 
 ---
-I'm a Data Scientist from Munich with expertise in machine learning and predictive modeling. Available for data science and analytics contracts from 2027.
+I'm a Data Scientist from Munich with expertise in machine learning and predictive modeling. Open to consulting work.
 
 
 ## EXPERIENCE
 
 ### Independent Contractor
 
-*2027 onward*
+**Mercor** · *02/26—present*
 
 ### Business Analyst, Data Preparation and Reporting
 
-**City of Munich, Treasury** · *Jan 2022 – Dec 2025*
+**City of Munich, Treasury** · *01/22—12/25*
 
 - Prepared and validated municipal data for migration to SAP S/4HANA and automated recurring transformations in Excel and VBA.
 - Built SAP Analytics Cloud prototypes for daily cash reporting, maintained inputs for treasury liquidity planning, and supported system and user acceptance testing with finance and IT.
 
 ### Senior Data Scientist
-*06/18—10/21*  
+
+**ONE LOGIC GmbH** · *06/18—10/21*
+
 - Led and managed diverse Data Science, Machine Learning, and AI projects.
 - Collaborated on app development initiatives, integrating data products.
 - Utilized technologies such as R, Python, SQL, git, Power BI, and NLP.
 
 ### Data and Analytics Specialist
-*09/15—05/18*  
+
+**Hiscox** · *09/15—05/18*
+
 - Spearheaded integration of data analytics in underwriting processes.
 - Developed predictive models using RShiny and integrated external data.
 - Provided insights influencing strategic decisions in European markets.
 
-### Fraud Analyst 
-*03/11—11/13*  
+### Fraud Analyst
+
+*03/11—11/13*
+
 - Developed and deployed multivariate predictive models reducing fraud losses.
 - Produced visualizations to communicate complex data patterns.
 - Reported risk analysis findings, aiding informed decision-making.
@@ -67,29 +73,34 @@ I'm a Data Scientist from Munich with expertise in machine learning and predicti
 *07/22—07/23*
 
 ### Bayesian Data Analysis Course, Hasso Plattner Institut
- 
+
 - Gained knowledge in probabilistic modeling and Bayesian theories.
 
 ### Practical Deep Learning for Coders, fast.ai
+
 - Acquired expertise in deep learning with Python and PyTorch.
 
 ## SKILLS
 
 **Programming Languages and Libraries**
+
 - R: Proficiency in R programming, RShiny, ggplot2.
 - Python: Experience in Pandas, Matplotlib, Scikit-Learn, PyTorch.
 - SQL: Proficient in database management and manipulation.
 
 **Data Analysis and Machine Learning**
+
 - Statistical Analysis: Strong skills in Bayesian Data Analysis and Causal Inference.
 - Machine Learning: Experience in ML models, neural networks, and computer vision.
 - NLP: Proficient in NLP techniques, experience with Hugging Face library.
 
 **Data Visualization and Reporting Tools**
+
 - Power BI: Experienced in data visualizations and reports.
 - MS Office: Proficient in Excel for data analysis and reporting.
 
 **Software and Tools**
+
 - GitHub & Jupyter: Proficient in version control and data analysis workflows.
 - JIRA and Confluence: Skilled in project management and team collaboration.
 

@@ -88,14 +88,14 @@
     "href": "about.html",
     "title": "About me",
     "section": "",
-    "text": "I’m a Data Scientist from Munich with expertise in machine learning and predictive modeling. Available for data science and analytics contracts from 2027."
+    "text": "I’m a Data Scientist from Munich with expertise in machine learning and predictive modeling. Open to consulting work."
   },
   {
     "objectID": "about.html#experience",
     "href": "about.html#experience",
     "title": "About me",
     "section": "EXPERIENCE",
-    "text": "EXPERIENCE\n\nIndependent Contractor\n2027 onward\n\n\nBusiness Analyst, Data Preparation and Reporting\nCity of Munich, Treasury · Jan 2022 – Dec 2025\n\nPrepared and validated municipal data for migration to SAP S/4HANA and automated recurring transformations in Excel and VBA.\nBuilt SAP Analytics Cloud prototypes for daily cash reporting, maintained inputs for treasury liquidity planning, and supported system and user acceptance testing with finance and IT.\n\n\n\nSenior Data Scientist\n06/18—10/21\n- Led and managed diverse Data Science, Machine Learning, and AI projects. - Collaborated on app development initiatives, integrating data products. - Utilized technologies such as R, Python, SQL, git, Power BI, and NLP.\n\n\nData and Analytics Specialist\n09/15—05/18\n- Spearheaded integration of data analytics in underwriting processes. - Developed predictive models using RShiny and integrated external data. - Provided insights influencing strategic decisions in European markets.\n\n\nFraud Analyst\n03/11—11/13\n- Developed and deployed multivariate predictive models reducing fraud losses. - Produced visualizations to communicate complex data patterns. - Reported risk analysis findings, aiding informed decision-making. - Spearheaded development of KPIs to evaluate fraud metrics."
+    "text": "EXPERIENCE\n\nIndependent Contractor\nMercor · 02/26—present\n\n\nBusiness Analyst, Data Preparation and Reporting\nCity of Munich, Treasury · 01/22—12/25\n\nPrepared and validated municipal data for migration to SAP S/4HANA and automated recurring transformations in Excel and VBA.\nBuilt SAP Analytics Cloud prototypes for daily cash reporting, maintained inputs for treasury liquidity planning, and supported system and user acceptance testing with finance and IT.\n\n\n\nSenior Data Scientist\nONE LOGIC GmbH · 06/18—10/21\n\nLed and managed diverse Data Science, Machine Learning, and AI projects.\nCollaborated on app development initiatives, integrating data products.\nUtilized technologies such as R, Python, SQL, git, Power BI, and NLP.\n\n\n\nData and Analytics Specialist\nHiscox · 09/15—05/18\n\nSpearheaded integration of data analytics in underwriting processes.\nDeveloped predictive models using RShiny and integrated external data.\nProvided insights influencing strategic decisions in European markets.\n\n\n\nFraud Analyst\n03/11—11/13\n\nDeveloped and deployed multivariate predictive models reducing fraud losses.\nProduced visualizations to communicate complex data patterns.\nReported risk analysis findings, aiding informed decision-making.\nSpearheaded development of KPIs to evaluate fraud metrics."
   },
   {
     "objectID": "about.html#education",
@@ -116,7 +116,7 @@
     "href": "about.html#skills",
     "title": "About me",
     "section": "SKILLS",
-    "text": "SKILLS\nProgramming Languages and Libraries - R: Proficiency in R programming, RShiny, ggplot2. - Python: Experience in Pandas, Matplotlib, Scikit-Learn, PyTorch. - SQL: Proficient in database management and manipulation.\nData Analysis and Machine Learning - Statistical Analysis: Strong skills in Bayesian Data Analysis and Causal Inference. - Machine Learning: Experience in ML models, neural networks, and computer vision. - NLP: Proficient in NLP techniques, experience with Hugging Face library.\nData Visualization and Reporting Tools - Power BI: Experienced in data visualizations and reports. - MS Office: Proficient in Excel for data analysis and reporting.\nSoftware and Tools - GitHub & Jupyter: Proficient in version control and data analysis workflows. - JIRA and Confluence: Skilled in project management and team collaboration."
+    "text": "SKILLS\nProgramming Languages and Libraries\n\nR: Proficiency in R programming, RShiny, ggplot2.\nPython: Experience in Pandas, Matplotlib, Scikit-Learn, PyTorch.\nSQL: Proficient in database management and manipulation.\n\nData Analysis and Machine Learning\n\nStatistical Analysis: Strong skills in Bayesian Data Analysis and Causal Inference.\nMachine Learning: Experience in ML models, neural networks, and computer vision.\nNLP: Proficient in NLP techniques, experience with Hugging Face library.\n\nData Visualization and Reporting Tools\n\nPower BI: Experienced in data visualizations and reports.\nMS Office: Proficient in Excel for data analysis and reporting.\n\nSoftware and Tools\n\nGitHub & Jupyter: Proficient in version control and data analysis workflows.\nJIRA and Confluence: Skilled in project management and team collaboration."
   },
   {
     "objectID": "index.html",
