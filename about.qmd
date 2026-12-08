@@ -22,10 +22,21 @@ about:
       href: https://huggingface.co/ChrZeller   
 
 ---
-I'm a Data Scientist from Munich with expertise in machine learning and predictive modeling. Open to consulting work. 
+I'm a Data Scientist from Munich with expertise in machine learning and predictive modeling. Available for data science and analytics contracts from 2027.
 
 
 ## EXPERIENCE
+
+### Independent Contractor
+
+*2027 onward*
+
+### Business Analyst, Data Preparation and Reporting
+
+**City of Munich, Treasury** · *Jan 2022 – Dec 2025*
+
+- Prepared and validated municipal data for migration to SAP S/4HANA and automated recurring transformations in Excel and VBA.
+- Built SAP Analytics Cloud prototypes for daily cash reporting, maintained inputs for treasury liquidity planning, and supported system and user acceptance testing with finance and IT.
 
 ### Senior Data Scientist
 *06/18—10/21*  
