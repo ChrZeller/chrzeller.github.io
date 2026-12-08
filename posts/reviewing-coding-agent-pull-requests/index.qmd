@@ -1,0 +1,21 @@
+---
+title: "How to Review a Pull Request Written by a Coding Agent"
+description: "How to review an agent-authored pull request using the issue, the diff, and the evidence."
+author: "Christian Zeller"
+date: "2026-08-02"
+categories: [agentic engineering]
+---
+
+A coding agent opens a pull request to prevent duplicate order-confirmation emails. The summary sounds plausible and the automated checks are green. Before merging, a reviewer still needs to know what happens when the same order event arrives twice or when a worker restarts partway through processing it.
+
+## Review the contract before the diff
+
+Read the issue and state the desired behavior in concrete terms. Processing the same order event repeatedly should lead to one customer notification. Separate orders should still produce separate messages. Then trace the change through the real entry point, from the incoming event to the send operation. A new helper can behave correctly in isolation while the worker still takes a different path.
+
+Look at what the tests actually exercise. A test that calls one function twice in the same process can catch a simple regression. It leaves concurrent workers and process restarts to other checks. For this example, verify how the service records whether an event has been handled and how the design behaves at the boundary between saving state and sending an email.
+
+## Check the scope and the rollout
+
+Read changes to configuration, dependencies, and shared utilities with the same care as the feature code. Each extra edit should have a reason tied to the fix. For an important behavior, reproduce the original failure using a development fixture and check that the patch resolves it. If production timing or infrastructure is hard to reproduce, ask for a rollout signal that would show a recurrence, such as the number of duplicate notifications by order ID. Google’s code review guidance covers design, functionality, complexity, and tests as separate things to inspect. [Google Engineering Practices](https://google.github.io/eng-practices/review/reviewer/looking-for.html)
+
+The pull request summary helps you locate the evidence. The decision to merge rests on the behavior you can verify and on how the team will detect a problem in production.

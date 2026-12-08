@@ -123,7 +123,7 @@
     "href": "index.html",
     "title": "The Digital Economist 👋",
     "section": "",
-    "text": "An Introduction to Foundation Models for Tabular Data\n\n\n\n\n\n\n\nfoundation models\n\n\ntabular data\n\n\n\n\nHow a pretrained model uses labeled rows to make predictions on a new table, illustrated with a rental example.\n\n\n\n\n\n\nOct 3, 2026\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nUnlocking the Potential of Transfer Learning in Computer Vision: Doing More with Less Data\n\n\n\n\n\n\n\ndeep learning\n\n\ncomputer vision\n\n\nfoundation models\n\n\n\n\n\n\n\n\n\n\n\nMay 18, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nStatistical Doppelgängers: How Synthetic Control Clones Can Answear Causal Questions\n\n\n\n\n\n\n\nnews\n\n\ncausal inference\n\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nMar 17, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nCode, Connect, and Convey\n\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nJan 14, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\nNo matching items"
+    "text": "An Introduction to Foundation Models for Tabular Data\n\n\n\n\n\n\n\nfoundation models\n\n\ntabular data\n\n\n\n\nHow a pretrained model uses labeled rows to make predictions on a new table, illustrated with a rental example.\n\n\n\n\n\n\nOct 3, 2026\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nHow to Review a Pull Request Written by a Coding Agent\n\n\n\n\n\n\n\nagentic engineering\n\n\n\n\nHow to review an agent-authored pull request using the issue, the diff, and the evidence.\n\n\n\n\n\n\nAug 2, 2026\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nTest-Driven Development with Coding Agents\n\n\n\n\n\n\n\nagentic engineering\n\n\n\n\nHow a failing test can give a coding agent a precise target for a change.\n\n\n\n\n\n\nApr 30, 2026\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nGiving Coding Agents the Context They Need\n\n\n\n\n\n\n\nagentic engineering\n\n\nagentic AI\n\n\n\n\nWhat to give a coding agent so it can work effectively inside a repository.\n\n\n\n\n\n\nJan 26, 2026\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nWhat Should an AI Agent Remember?\n\n\n\n\n\n\n\nagentic AI\n\n\n\n\nHow to decide what an agent should store, retrieve, update, and forget.\n\n\n\n\n\n\nOct 24, 2025\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nHow to Detect Model Drift After Deployment\n\n\n\n\n\n\n\nmachine learning\n\n\n\n\nWhat to monitor when production data changes and true outcomes arrive late.\n\n\n\n\n\n\nJul 22, 2025\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nWhen Does a Task Need an AI Agent?\n\n\n\n\n\n\n\nagentic AI\n\n\n\n\nA practical way to decide when to give a model control over which step comes next.\n\n\n\n\n\n\nApr 19, 2025\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nWhat a Policy Threshold Can Tell Us About Cause and Effect\n\n\n\n\n\n\n\ncausal inference\n\n\nanalysis\n\n\n\n\nHow a cutoff can identify a local treatment effect, illustrated by a small-business subsidy.\n\n\n\n\n\n\nJan 15, 2025\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nDouble Machine Learning for Causal Inference\n\n\n\n\n\n\n\ncausal inference\n\n\nmachine learning\n\n\n\n\nHow residualization and cross-fitting put flexible prediction models to work in a causal analysis.\n\n\n\n\n\n\nNov 29, 2024\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nHow Language Models Use Tools\n\n\n\n\n\n\n\nagentic AI\n\n\n\n\nWhat happens when a language model asks an application to look something up or perform an action.\n\n\n\n\n\n\nOct 13, 2024\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nChoosing Metrics for Imbalanced Classification\n\n\n\n\n\n\n\nmachine learning\n\n\n\n\nA worked example of choosing classification metrics when positive cases are rare.\n\n\n\n\n\n\nJul 11, 2024\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nHow Causal Diagrams Help You Decide What to Control For\n\n\n\n\n\n\n\ncausal inference\n\n\n\n\nWhy confounders, mediators, and colliders call for different adjustment decisions.\n\n\n\n\n\n\nApr 8, 2024\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nWhen Can You Trust a Model’s Predicted Probabilities?\n\n\n\n\n\n\n\nmachine learning\n\n\n\n\nHow to check whether a predicted probability corresponds to an observed frequency.\n\n\n\n\n\n\nJan 5, 2024\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nHow to Measure a Policy’s Impact with Difference-in-Differences\n\n\n\n\n\n\n\ncausal inference\n\n\nanalysis\n\n\n\n\nA two-city example of difference-in-differences and what it takes to interpret the estimate causally.\n\n\n\n\n\n\nOct 3, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nHow Data Leakage Inflates Model Performance\n\n\n\n\n\n\n\nmachine learning\n\n\n\n\nHow a field available in your dataset can give a model information it would lack in production.\n\n\n\n\n\n\nJul 1, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nUnlocking the Potential of Transfer Learning in Computer Vision: Doing More with Less Data\n\n\n\n\n\n\n\ndeep learning\n\n\ncomputer vision\n\n\nfoundation models\n\n\n\n\n\n\n\n\n\n\n\nMay 18, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nStatistical Doppelgängers: How Synthetic Control Clones Can Answear Causal Questions\n\n\n\n\n\n\n\nnews\n\n\ncausal inference\n\n\nanalysis\n\n\n\n\n\n\n\n\n\n\n\nMar 17, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\n  \n\n\n\n\nCode, Connect, and Convey\n\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\n\n\nJan 14, 2023\n\n\nChristian Zeller\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "posts/transfer-learning/index.html",
@@ -194,5 +194,313 @@
     "title": "An Introduction to Foundation Models for Tabular Data",
     "section": "When is it worth trying?",
     "text": "When is it worth trying?\nA small labeled dataset is a good starting point. For the rental example, you could give the foundation model older listings as context and fit a gradient-boosted tree model on those same listings. Test both on newer listings and compare their mean absolute error, or how far off their predictions are on average, in euros. A chronological split reflects how the model would actually be used to price future listings.\nAs the table grows, supplying more rows as context can increase prediction time and memory use. Measure both on the hardware you plan to use. The appeal is that you can get a first set of predictions with a pretrained model and then use the same held-out data to decide which approach works best for your table."
+  },
+  {
+    "objectID": "posts/when-to-use-ai-agent/index.html",
+    "href": "posts/when-to-use-ai-agent/index.html",
+    "title": "When Does a Task Need an AI Agent?",
+    "section": "",
+    "text": "A business wants help processing supplier invoices. Some invoices follow a standard format and match a purchase order. Others refer to partial deliveries or arrive with mismatched line items. The two cases ask for different kinds of automation."
+  },
+  {
+    "objectID": "posts/when-to-use-ai-agent/index.html#identify-what-varies-between-cases",
+    "href": "posts/when-to-use-ai-agent/index.html#identify-what-varies-between-cases",
+    "title": "When Does a Task Need an AI Agent?",
+    "section": "Identify what varies between cases",
+    "text": "Identify what varies between cases\nA workflow can follow a fixed sequence for standard invoices. Extract the invoice fields, look up the purchase order, compare amounts, and send any mismatch to a reviewer. A language model can help extract the fields even when the sequence of steps is defined in code.\nAn agent is useful when the next step depends on findings along the way. A discrepancy might lead it to inspect a delivery note, search for a credit memo, or gather evidence for a reviewer. In this example the agent can choose among read-only operations and produce a summary. Approval of a payment stays with the existing approval process. Anthropic describes workflows as systems with predefined paths and agents as systems where the model directs how to use tools as it works through a task. Anthropic (2024)"
+  },
+  {
+    "objectID": "posts/when-to-use-ai-agent/index.html#compare-both-approaches-on-the-same-cases",
+    "href": "posts/when-to-use-ai-agent/index.html#compare-both-approaches-on-the-same-cases",
+    "title": "When Does a Task Need an AI Agent?",
+    "section": "Compare both approaches on the same cases",
+    "text": "Compare both approaches on the same cases\nStart with a batch of representative examples. Include straightforward matches, cases the reviewer can resolve from supporting documents, and cases where evidence is missing. Run the fixed workflow and the agent on the same examples. Compare the share sent to the correct reviewer, the quality of the supporting evidence, and the time a human spends resolving each case. Also record how many tool calls the agent uses and when it stops.\nA useful boundary is the moment an action would become hard to undo. Gathering evidence is easy to review, while approving or paying an invoice changes the business record. Give the agent a clear stopping condition, such as reaching the review decision with the available information or exhausting its allowed lookups. The test should show which exceptions benefit from choosing a path and which are already handled by a simple rule."
+  },
+  {
+    "objectID": "posts/regression-discontinuity/index.html",
+    "href": "posts/regression-discontinuity/index.html",
+    "title": "What a Policy Threshold Can Tell Us About Cause and Effect",
+    "section": "",
+    "text": "Imagine a training subsidy available to firms with fewer than 50 employees. Firms with 49 and 50 employees are close in size, but they face different eligibility rules. If firms are comparable near that cutoff, the change in eligibility creates a way to study the subsidy. This is the basic idea of a regression discontinuity design."
+  },
+  {
+    "objectID": "posts/regression-discontinuity/index.html#look-at-what-changes-at-the-cutoff",
+    "href": "posts/regression-discontinuity/index.html#look-at-what-changes-at-the-cutoff",
+    "title": "What a Policy Threshold Can Tell Us About Cause and Effect",
+    "section": "Look at what changes at the cutoff",
+    "text": "Look at what changes at the cutoff\nThe running variable is the measure used to assign eligibility, here the recorded employee count. An analyst might plot training expenditure on the vertical axis and employee count on the horizontal axis, then estimate trends separately on the two sides. The discontinuity is the difference between the fitted outcomes at the eligibility boundary.\nIf all eligible firms receive the subsidy and all ineligible firms go without it, this is a sharp design. An uptake rate that jumps but falls short of a full switch creates a fuzzy design. Dividing the outcome jump by the uptake jump can identify a local effect for firms whose participation responds to eligibility, under additional assumptions. An estimate near 50 employees describes firms around that threshold. A large employer can face a different cost structure and react differently. Lee and Lemieux (2010)"
+  },
+  {
+    "objectID": "posts/regression-discontinuity/index.html#check-the-policy-and-the-data-together",
+    "href": "posts/regression-discontinuity/index.html#check-the-policy-and-the-data-together",
+    "title": "What a Policy Threshold Can Tell Us About Cause and Effect",
+    "section": "Check the policy and the data together",
+    "text": "Check the policy and the data together\nFind out exactly how the responsible agency counted employees and when firms learned the rule. Firms may be able to change their headcount or how they report it. Look for clustering on the eligible side and examine whether pre-policy characteristics jump at the same cutoff. Check if another policy also changes there. A second intervention can make the jump hard to attribute to the training subsidy alone.\nExact employee counts are discrete, so inspect how many distinct values and firms you have close to the threshold. Compare estimates from sensible windows around the cutoff and show uncertainty. A small window buys comparability at the cost of information, and a large one relies more heavily on how you model the relationship with firm size."
+  },
+  {
+    "objectID": "posts/language-model-tools/index.html",
+    "href": "posts/language-model-tools/index.html",
+    "title": "How Language Models Use Tools",
+    "section": "",
+    "text": "A customer asks a bookseller whether a title is available for pickup today. An inventory system can answer that question. A language model can interpret the customer’s request and turn the inventory result into a useful reply. Tool use connects those two capabilities."
+  },
+  {
+    "objectID": "posts/language-model-tools/index.html#follow-one-tool-call",
+    "href": "posts/language-model-tools/index.html#follow-one-tool-call",
+    "title": "How Language Models Use Tools",
+    "section": "Follow one tool call",
+    "text": "Follow one tool call\nThe application tells the model which tools it may request and what arguments each takes. A stock lookup might require a book identifier and a shop location. If the customer provides a title shared by several books, the application or the model can ask for an author or edition before proceeding.\nOnce the inputs are clear, the model produces a structured request for the stock lookup. The application validates the request, runs it, and returns a result such as two copies at the requested shop. The model uses that response to write the answer. A tool call can also lead to another lookup when the first result is incomplete. ReAct demonstrated an early version of this idea by interleaving model reasoning with actions and observations from an external environment. Yao et al. (2023)"
+  },
+  {
+    "objectID": "posts/language-model-tools/index.html#put-checks-where-the-action-happens",
+    "href": "posts/language-model-tools/index.html#put-checks-where-the-action-happens",
+    "title": "How Language Models Use Tools",
+    "section": "Put checks where the action happens",
+    "text": "Put checks where the action happens\nThe inventory tool should accept known shop identifiers, check the requested book, and respond clearly when the inventory service is unavailable. The application can enforce those rules before executing a request. If the lookup times out, the assistant can acknowledge that availability is unknown and offer a retry. The error belongs in the conversation as an error, since guessing a stock count can send someone to the wrong store.\nStart with a read-only operation and define a few test cases. Include an ambiguous title, an empty result, and a temporary service error. For each, look at the requested tool, the submitted arguments, and the final reply together. A fluent response can hide a bad lookup. Inspecting all three parts shows whether the application actually answered the customer’s question."
+  },
+  {
+    "objectID": "posts/double-machine-learning/index.html",
+    "href": "posts/double-machine-learning/index.html",
+    "title": "Double Machine Learning for Causal Inference",
+    "section": "",
+    "text": "Suppose you want to estimate how participating in a job-training program affects annual earnings. People who enroll may differ in age, education, work history, and prior earnings. Those characteristics may interact in ways a simple regression misses. Machine learning can help estimate their relationships with both participation and earnings. Double machine learning, often shortened to DML, uses those predictions to estimate a causal parameter under an explicit design. Chernozhukov et al. (2018)"
+  },
+  {
+    "objectID": "posts/double-machine-learning/index.html#remove-the-part-explained-by-observed-characteristics",
+    "href": "posts/double-machine-learning/index.html#remove-the-part-explained-by-observed-characteristics",
+    "title": "Double Machine Learning for Causal Inference",
+    "section": "Remove the part explained by observed characteristics",
+    "text": "Remove the part explained by observed characteristics\nConsider the partially linear version of DML. One model predicts earnings from characteristics measured before the program. A second predicts participation from those same characteristics. For each person, subtract the predicted earnings from actual earnings and the predicted participation probability from the participation indicator.\nThese two residuals describe the parts of earnings and participation that the models could not predict from the controls. Regress the earnings residual on the participation residual to estimate the effect in the partially linear model. The estimating equation is orthogonal, which means small errors in the nuisance predictions have no first-order effect on the estimate under the method’s conditions. That property gives the prediction models room to be imperfect."
+  },
+  {
+    "objectID": "posts/double-machine-learning/index.html#use-out-of-fold-predictions",
+    "href": "posts/double-machine-learning/index.html#use-out-of-fold-predictions",
+    "title": "Double Machine Learning for Causal Inference",
+    "section": "Use out-of-fold predictions",
+    "text": "Use out-of-fold predictions\nSplit the data into folds. Fit the two prediction models on the other folds and use them to predict for the held-out fold. Repeat until each person has both predictions from models fit without that person’s data. This is cross-fitting. In applications with dependence, such as a program assigned to entire schools, plan the splits and inference around that structure."
+  },
+  {
+    "objectID": "posts/double-machine-learning/index.html#keep-the-design-in-view",
+    "href": "posts/double-machine-learning/index.html#keep-the-design-in-view",
+    "title": "Double Machine Learning for Causal Inference",
+    "section": "Keep the design in view",
+    "text": "Keep the design in view\nThe earnings example still needs a credible set of pre-treatment controls and enough overlap between participants and nonparticipants with similar characteristics. Motivation that affects both participation and earnings could remain an unmeasured confounder. An analyst should explain why the available controls make the comparison plausible, show where participation probabilities provide little overlap, and report an uncertainty interval with the estimate. That is the part of the analysis that tells readers what the number can support."
+  },
+  {
+    "objectID": "posts/data-leakage/index.html",
+    "href": "posts/data-leakage/index.html",
+    "title": "How Data Leakage Inflates Model Performance",
+    "section": "",
+    "text": "A retailer wants to predict which online orders will be returned within 30 days. An analyst trains a model on historical orders and finds that one field is strikingly predictive. It records whether a return label was printed. The field is genuine, and it appears on the same row as the order. The problem is timing. At checkout, when the model would actually make its prediction, the customer has yet to request a return."
+  },
+  {
+    "objectID": "posts/data-leakage/index.html#start-with-the-prediction-time",
+    "href": "posts/data-leakage/index.html#start-with-the-prediction-time",
+    "title": "How Data Leakage Inflates Model Performance",
+    "section": "Start with the prediction time",
+    "text": "Start with the prediction time\nData leakage happens when information from outside the intended prediction setting influences training or evaluation. An order amount is available at checkout. A later support message or a final refund status belongs to the future from that order’s point of view. A feature can also leak indirectly. A lifetime customer summary calculated at the end of the month may include purchases that happened after the order being scored. Kaufman et al. (2012)\nWrite down when a prediction is made, what outcome it predicts, and when each input becomes known. For an order placed Tuesday afternoon, build customer totals from events observed by that point. A point-in-time join applies that cutoff separately to each row. Filtering every feature table at the end of the training period still exposes later events to earlier rows."
+  },
+  {
+    "objectID": "posts/data-leakage/index.html#keep-the-test-data-outside-model-fitting",
+    "href": "posts/data-leakage/index.html#keep-the-test-data-outside-model-fitting",
+    "title": "How Data Leakage Inflates Model Performance",
+    "section": "Keep the test data outside model fitting",
+    "text": "Keep the test data outside model fitting\nThere is a second route for leakage. If you select features by looking at their relationship with the outcome in the full dataset, your held-out labels have already shaped the model. Fit the feature selector on the training data inside each cross-validation fold. Apply that fitted transformation to the validation rows. The same separation applies to preprocessing steps such as imputation and scaling. Scikit-learn 1.2 documentation\nA useful final check is to reconstruct a small historical prediction by hand. Pick one order, move the clock back to checkout, and ask where every input would have come from. Then evaluate the pipeline on a later period that resembles deployment. If the score drops after removing a suspect field, the lower score is the one you can use to plan."
+  },
+  {
+    "objectID": "posts/causal-diagrams/index.html",
+    "href": "posts/causal-diagrams/index.html",
+    "title": "How Causal Diagrams Help You Decide What to Control For",
+    "section": "",
+    "text": "Suppose you want to estimate how a job-training program affects earnings one year later. Your dataset includes prior education, employment after the program, and a flag for whether participants answered a follow-up survey. All three variables may be useful for prediction. A causal analysis asks a different question about each one. What process put it in the data?"
+  },
+  {
+    "objectID": "posts/causal-diagrams/index.html#draw-the-arrows-before-choosing-controls",
+    "href": "posts/causal-diagrams/index.html#draw-the-arrows-before-choosing-controls",
+    "title": "How Causal Diagrams Help You Decide What to Control For",
+    "section": "Draw the arrows before choosing controls",
+    "text": "Draw the arrows before choosing controls\nA causal diagram records assumptions about which variables can affect which others. In this example, prior education might influence both enrollment in the training program and future earnings. That creates a path from training back through education and on to earnings. Adjusting for education can block this path if education is measured and the rest of the adjustment set is appropriate. A single measured confounder rarely settles the entire design.\nPost-program employment comes later. The program can help participants find jobs, which can increase earnings. Employment is then a mediator. Adjusting for it blocks part of the very effect you may want to measure. If your target is the total effect, preserve that path. A direct effect requires its own definition and assumptions."
+  },
+  {
+    "objectID": "posts/causal-diagrams/index.html#how-a-control-can-introduce-bias",
+    "href": "posts/causal-diagrams/index.html#how-a-control-can-introduce-bias",
+    "title": "How Causal Diagrams Help You Decide What to Control For",
+    "section": "How a control can introduce bias",
+    "text": "How a control can introduce bias\nImagine that program participation makes people more likely to answer the survey. Higher earnings also make a reply more likely. Survey response now has two arrows pointing into it, forming a collider. Restricting the analysis to respondents can associate training and earnings through this selection process, even if the program itself has zero effect. A practical implication is to examine why outcomes are missing and whether another source, such as administrative earnings records, covers the eligible population more broadly. Greenland, Pearl and Robins (1999)\nThe diagram makes the assumptions visible. Start with the effect you want, add variables in time order, and label the arrows that are uncertain. A productive review question is which adjustment decision would change if one uncertain arrow pointed the other way."
+  },
+  {
+    "objectID": "posts/ai-agent-memory/index.html",
+    "href": "posts/ai-agent-memory/index.html",
+    "title": "What Should an AI Agent Remember?",
+    "section": "",
+    "text": "A meeting assistant is helping to arrange a weekly call. In the current conversation, someone suggests Tuesday at 10. From an earlier conversation, the assistant knows that the organizer usually prefers mornings. It also has access to a calendar. Each source helps answer a different question, and each needs its own rules for how long it stays useful."
+  },
+  {
+    "objectID": "posts/ai-agent-memory/index.html#separate-working-context-from-durable-information",
+    "href": "posts/ai-agent-memory/index.html#separate-working-context-from-durable-information",
+    "title": "What Should an AI Agent Remember?",
+    "section": "Separate working context from durable information",
+    "text": "Separate working context from durable information\nWorking context contains the current request, candidate times, and results from recent tool calls. The candidate time belongs to this task. A durable preference, such as a recurring preference for morning calls, can help future tasks if it was explicitly given and recorded with the right scope. An old calendar result is a snapshot. Check the calendar again when someone asks about current availability.\nAn agent can also retrieve selected past records. Give each record a source and a date. A search result from a calendar and a remembered preference carry different kinds of evidence. Park and colleagues used a memory system with retrieval in their simulated agents, illustrating how selected past observations can influence later behavior. Park et al. (2023)"
+  },
+  {
+    "objectID": "posts/ai-agent-memory/index.html#design-for-correction-as-well-as-recall",
+    "href": "posts/ai-agent-memory/index.html#design-for-correction-as-well-as-recall",
+    "title": "What Should an AI Agent Remember?",
+    "section": "Design for correction as well as recall",
+    "text": "Design for correction as well as recall\nConsider what should happen when the organizer says to switch to afternoons. Update the stored preference and make sure older conflicting records lose priority. If the change applies only to next week, the long-term preference can remain valid. Give users a way to inspect and remove what the assistant has saved. Keep temporary tool results tied to the task where they were gathered.\nA practical test set includes a new preference, a correction, a one-time exception, and a request where the preference belongs to someone else. The last case matters because one person’s availability says little about another’s. For each test, check what the system stored, what it retrieved, and how the response used it. Good memory helps an agent bring the right fact into the right task and recognize when it needs fresh evidence."
+  },
+  {
+    "objectID": "posts/coding-agent-context/index.html",
+    "href": "posts/coding-agent-context/index.html",
+    "title": "Giving Coding Agents the Context They Need",
+    "section": "",
+    "text": "Imagine asking a coding agent to accept a new date format in a CSV importer. The request fits in one sentence, yet the repository may have two importers, several places to parse dates, and tests for input that existing customers still send. A useful task description gives the agent a way to find the relevant path and verify it."
+  },
+  {
+    "objectID": "posts/coding-agent-context/index.html#put-stable-instructions-in-the-repository",
+    "href": "posts/coding-agent-context/index.html#put-stable-instructions-in-the-repository",
+    "title": "Giving Coding Agents the Context They Need",
+    "section": "Put stable instructions in the repository",
+    "text": "Put stable instructions in the repository\nKeep repeatable setup steps close to the code. A short repository guide can point to the normal entry point, identify how to run a targeted test, and explain which files are generated. An AGENTS.md file is one convention for recording this information for coding agents. Treat it as documentation that someone on the team can verify. A stale test command can be worse than an absent one because it gives the agent false confidence. AGENTS.md format"
+  },
+  {
+    "objectID": "posts/coding-agent-context/index.html#give-the-task-a-concrete-example",
+    "href": "posts/coding-agent-context/index.html#give-the-task-a-concrete-example",
+    "title": "Giving Coding Agents the Context They Need",
+    "section": "Give the task a concrete example",
+    "text": "Give the task a concrete example\nA useful brief could say that the import must accept dates in YYYY-MM-DD format, support existing DD.MM.YYYY inputs, and keep rejecting ambiguous strings such as 03/04/26. It can name a representative CSV fixture and point to the existing parser. The acceptance criteria define what the behavior should be, while the repository guide explains how to work on it.\nAsk the agent to read the importer and its closest tests before deciding where to edit. Starting from the behavior’s public entry point helps prevent a patch that fixes a helper but leaves real imports broken. It also gives the agent a chance to discover an existing parser that should be reused."
+  },
+  {
+    "objectID": "posts/coding-agent-context/index.html#ask-for-evidence-from-the-repo",
+    "href": "posts/coding-agent-context/index.html#ask-for-evidence-from-the-repo",
+    "title": "Giving Coding Agents the Context They Need",
+    "section": "Ask for evidence from the repo",
+    "text": "Ask for evidence from the repo\nA good handoff includes the files changed, the tests run, and any case the agent could only reason about. Ask for the actual test command. A report that says “tests pass” is hard to interpret if it refers to a different suite or a fixture that avoids the normal import path. The smaller the brief, the more each detail should help the agent locate, implement, or verify the change."
+  },
+  {
+    "objectID": "posts/difference-in-differences/index.html",
+    "href": "posts/difference-in-differences/index.html",
+    "title": "How to Measure a Policy’s Impact with Difference-in-Differences",
+    "section": "",
+    "text": "Imagine two cities tracking average bus travel times. One introduces a dedicated bus lane. The other keeps its existing road layout. The first city sees faster trips after the change, but traffic was easing across the region as well. How much improvement can we attribute to the bus lane?"
+  },
+  {
+    "objectID": "posts/difference-in-differences/index.html#compare-changes-in-both-cities",
+    "href": "posts/difference-in-differences/index.html#compare-changes-in-both-cities",
+    "title": "How to Measure a Policy’s Impact with Difference-in-Differences",
+    "section": "Compare changes in both cities",
+    "text": "Compare changes in both cities\nIn this illustrative example, the city that adds the lane improves from 24 to 20 minutes. The comparison city improves from 22 to 21 minutes.\n\n\n\nCity\nBefore\nAfter\nChange\n\n\n\n\nWith the new bus lane\n24 min\n20 min\n−4 min\n\n\nComparison city\n22 min\n21 min\n−1 min\n\n\n\nThe difference-in-differences estimate is −4 minus −1, or −3 minutes. The comparison city’s one-minute improvement supplies an estimate of the change the treated city would have experienced without the lane. The cities can start at different levels. What matters for that calculation is how their travel times would have moved in the absence of the policy."
+  },
+  {
+    "objectID": "posts/difference-in-differences/index.html#ask-whether-the-comparison-holds-up",
+    "href": "posts/difference-in-differences/index.html#ask-whether-the-comparison-holds-up",
+    "title": "How to Measure a Policy’s Impact with Difference-in-Differences",
+    "section": "Ask whether the comparison holds up",
+    "text": "Ask whether the comparison holds up\nThat condition is called parallel trends. Look at several months of pre-policy data and ask whether the two cities moved together. Similar pre-trends make the comparison more plausible while leaving open what would have happened afterward. Check the local context too. A fuel-price change that affects both cities similarly fits the design. A major road closure in just one city, starting with the pilot, could change the estimate. The comparison is also harder to interpret if displaced traffic affects the other city.\nFor a real analysis, plot the two series and mark the intervention date. Examine the timing and size of any changes before the policy. If several cities adopt the lane at different times, keep track of which cities are valid comparisons for each adoption group. Treatment effects can evolve after adoption, and methods for staggered designs account for that. Callaway and Sant’Anna (2021)"
+  },
+  {
+    "objectID": "posts/imbalanced-classification/index.html",
+    "href": "posts/imbalanced-classification/index.html",
+    "title": "Choosing Metrics for Imbalanced Classification",
+    "section": "",
+    "text": "A team has 1,000 transactions to screen and knows that 20 of them were fraudulent. A system that labels every transaction as legitimate gets 98% accuracy. That number is compatible with finding zero cases for the investigators. To evaluate the system, start with the action it supports and the resources available to take that action."
+  },
+  {
+    "objectID": "posts/imbalanced-classification/index.html#count-the-alerts-and-the-cases-found",
+    "href": "posts/imbalanced-classification/index.html#count-the-alerts-and-the-cases-found",
+    "title": "Choosing Metrics for Imbalanced Classification",
+    "section": "Count the alerts and the cases found",
+    "text": "Count the alerts and the cases found\nSuppose two alert thresholds produce the following results on the same set of transactions.\n\n\n\nRule\nAlerts\nFraud found\nPrecision\nRecall\n\n\n\n\nHigher threshold\n50\n15\n30%\n75%\n\n\nLower threshold\n100\n18\n18%\n90%\n\n\n\nPrecision is the share of alerts that are genuine. Recall is the share of all genuine cases that the system catches. Lowering the threshold in this example finds three more fraud cases and requires 50 more reviews. If the team has capacity for 50 reviews, the first row is directly actionable. Top-50 precision is also a useful way to compare models when that capacity is fixed."
+  },
+  {
+    "objectID": "posts/imbalanced-classification/index.html#compare-what-happens-across-thresholds",
+    "href": "posts/imbalanced-classification/index.html#compare-what-happens-across-thresholds",
+    "title": "Choosing Metrics for Imbalanced Classification",
+    "section": "Compare what happens across thresholds",
+    "text": "Compare what happens across thresholds\nA precision–recall curve shows how those two quantities move as the cutoff changes. For rare events, it draws attention to how many false alarms accompany the cases found. The positive rate is a useful reference. In this example, alerts chosen randomly would have an expected precision of about 2%, and that reference would change if fraud became more frequent. Saito and Rehmsmeier (2015)\nSet the cutoff using validation data that resembles the population the model will score. Measure the final operating point on a separate test period. If you oversample positive cases while training, report alert precision on an evaluation set that reflects real prevalence. The resulting comparison can answer a practical question for stakeholders. How many reviews will it take to find one more case?"
+  },
+  {
+    "objectID": "posts/model-drift/index.html",
+    "href": "posts/model-drift/index.html",
+    "title": "How to Detect Model Drift After Deployment",
+    "section": "",
+    "text": "A model predicts next-day delivery delays from warehouse workload, route, and carrier. It performs well in spring. By autumn the retailer has added a carrier and begun shipping to several new regions. A dashboard shows that average predicted delay risk has risen. What should the team investigate first?"
+  },
+  {
+    "objectID": "posts/model-drift/index.html#monitor-the-data-and-the-outcome-separately",
+    "href": "posts/model-drift/index.html#monitor-the-data-and-the-outcome-separately",
+    "title": "How to Detect Model Drift After Deployment",
+    "section": "Monitor the data and the outcome separately",
+    "text": "Monitor the data and the outcome separately\nInput drift is a change in the distribution of the features the model sees. A new mix of carriers or a sudden increase in missing route values can be visible immediately. Model performance is measured against actual delivery outcomes, which arrive later. Changes in inputs can occur with stable performance. Performance can also deteriorate when the relationship between inputs and delays changes, even if the monitored feature distributions look familiar. Rabanser, Günnemann and Lipton (2019)\nUse the early signals to guide investigation. Compare input distributions with an appropriate baseline, such as the same day of the week or the same seasonal period. Look at missing values and unseen categories. Break down the results by carrier and region, since an aggregate measure can obscure a problem in one delivery network."
+  },
+  {
+    "objectID": "posts/model-drift/index.html#wait-for-complete-outcomes-before-scoring",
+    "href": "posts/model-drift/index.html#wait-for-complete-outcomes-before-scoring",
+    "title": "How to Detect Model Drift After Deployment",
+    "section": "Wait for complete outcomes before scoring",
+    "text": "Wait for complete outcomes before scoring\nOnce labels arrive, compare delivery predictions with actual delays for shipments that have had time to finish. Including recently dispatched packages can bias the analysis toward shipments whose labels arrived early. Track calibration or an error metric that fits the decision the model supports. If a team manually intervenes on high-risk parcels, record those interventions so a change in routing policy can be distinguished from an ordinary change in demand.\nChoose a response based on the diagnosis. A renamed carrier code calls for a data pipeline fix. A stable business change that reduces predictive accuracy may call for retraining. The monitoring report should connect each signal to a question and identify who will answer it."
+  },
+  {
+    "objectID": "posts/probability-calibration/index.html",
+    "href": "posts/probability-calibration/index.html",
+    "title": "When Can You Trust a Model’s Predicted Probabilities?",
+    "section": "",
+    "text": "A support team scores incoming requests by their chance of missing a service deadline. Two models rank the urgent requests in nearly the same order. Yet one assigns a probability of 80% to many requests the other puts around 50%. That difference matters if staffing decisions depend on the predicted number of late requests."
+  },
+  {
+    "objectID": "posts/probability-calibration/index.html#compare-predictions-with-observed-outcomes",
+    "href": "posts/probability-calibration/index.html#compare-predictions-with-observed-outcomes",
+    "title": "When Can You Trust a Model’s Predicted Probabilities?",
+    "section": "Compare predictions with observed outcomes",
+    "text": "Compare predictions with observed outcomes\nA well-calibrated probability has a frequency interpretation. Across many requests given a probability close to 80%, roughly eight out of ten should miss the deadline. The comparison needs enough observations. If 8 out of 10 requests miss, the observed frequency is 80%, but the estimate is still noisy.\nA reliability diagram groups held-out predictions into bins. For each bin, plot the mean predicted probability against the fraction of cases where the event occurred. For example, suppose a bin has 200 requests with a mean prediction of 0.80 and 120 miss the deadline. The observed rate is 0.60, so the model overstates the risk in that bin. Show bin counts next to the plot to put a gap like this in context."
+  },
+  {
+    "objectID": "posts/probability-calibration/index.html#reserve-data-for-calibration-and-evaluation",
+    "href": "posts/probability-calibration/index.html#reserve-data-for-calibration-and-evaluation",
+    "title": "When Can You Trust a Model’s Predicted Probabilities?",
+    "section": "Reserve data for calibration and evaluation",
+    "text": "Reserve data for calibration and evaluation\nA calibration method learns a mapping from model scores to probabilities. A sigmoid is one option. Isotonic regression permits a more flexible monotonic mapping and generally needs more calibration data. Fit the mapping on predictions from cases held out from model training, or use a cross-validation scheme that produces out-of-fold predictions. Then evaluate the entire calibrated pipeline on separate data. Scikit-learn 1.3 documentation\nRanking and calibration answer different questions. Ranking tells the team which requests to review first. Calibration helps it estimate how many might miss the deadline. For staffing, I would check the reliability plot again on a newer period and examine the bins near the threshold where the team changes what it does. Guo et al. (2017)"
+  },
+  {
+    "objectID": "posts/reviewing-coding-agent-pull-requests/index.html",
+    "href": "posts/reviewing-coding-agent-pull-requests/index.html",
+    "title": "How to Review a Pull Request Written by a Coding Agent",
+    "section": "",
+    "text": "A coding agent opens a pull request to prevent duplicate order-confirmation emails. The summary sounds plausible and the automated checks are green. Before merging, a reviewer still needs to know what happens when the same order event arrives twice or when a worker restarts partway through processing it."
+  },
+  {
+    "objectID": "posts/reviewing-coding-agent-pull-requests/index.html#review-the-contract-before-the-diff",
+    "href": "posts/reviewing-coding-agent-pull-requests/index.html#review-the-contract-before-the-diff",
+    "title": "How to Review a Pull Request Written by a Coding Agent",
+    "section": "Review the contract before the diff",
+    "text": "Review the contract before the diff\nRead the issue and state the desired behavior in concrete terms. Processing the same order event repeatedly should lead to one customer notification. Separate orders should still produce separate messages. Then trace the change through the real entry point, from the incoming event to the send operation. A new helper can behave correctly in isolation while the worker still takes a different path.\nLook at what the tests actually exercise. A test that calls one function twice in the same process can catch a simple regression. It leaves concurrent workers and process restarts to other checks. For this example, verify how the service records whether an event has been handled and how the design behaves at the boundary between saving state and sending an email."
+  },
+  {
+    "objectID": "posts/reviewing-coding-agent-pull-requests/index.html#check-the-scope-and-the-rollout",
+    "href": "posts/reviewing-coding-agent-pull-requests/index.html#check-the-scope-and-the-rollout",
+    "title": "How to Review a Pull Request Written by a Coding Agent",
+    "section": "Check the scope and the rollout",
+    "text": "Check the scope and the rollout\nRead changes to configuration, dependencies, and shared utilities with the same care as the feature code. Each extra edit should have a reason tied to the fix. For an important behavior, reproduce the original failure using a development fixture and check that the patch resolves it. If production timing or infrastructure is hard to reproduce, ask for a rollout signal that would show a recurrence, such as the number of duplicate notifications by order ID. Google’s code review guidance covers design, functionality, complexity, and tests as separate things to inspect. Google Engineering Practices\nThe pull request summary helps you locate the evidence. The decision to merge rests on the behavior you can verify and on how the team will detect a problem in production."
+  },
+  {
+    "objectID": "posts/test-driven-development-coding-agents/index.html",
+    "href": "posts/test-driven-development-coding-agents/index.html",
+    "title": "Test-Driven Development with Coding Agents",
+    "section": "",
+    "text": "A checkout bug appears at a boundary. The shop offers free shipping for orders of €100 or more, but an order totaling exactly €100 still gets a shipping charge. This is a useful task for test-driven development because the expected behavior can be stated before anyone touches the implementation."
+  },
+  {
+    "objectID": "posts/test-driven-development-coding-agents/index.html#make-the-first-failure-meaningful",
+    "href": "posts/test-driven-development-coding-agents/index.html#make-the-first-failure-meaningful",
+    "title": "Test-Driven Development with Coding Agents",
+    "section": "Make the first failure meaningful",
+    "text": "Make the first failure meaningful\nAsk the coding agent for a focused test that exercises the normal shipping calculation with a €100 subtotal. Run the test against the current code. In this example, a meaningful failure would show that the function returned a shipping charge where the test expected zero. A missing dependency or mismatched fixture also fails a test, but resolving that failure says nothing about the bug.\nAdd a nearby case if it clarifies the rule. A subtotal of €99.99 should still incur the standard charge. Together, the two cases describe which side of the boundary each order belongs to. Review the assertions against the actual policy before changing the implementation."
+  },
+  {
+    "objectID": "posts/test-driven-development-coding-agents/index.html#fix-the-behavior-and-run-the-test-again",
+    "href": "posts/test-driven-development-coding-agents/index.html#fix-the-behavior-and-run-the-test-again",
+    "title": "Test-Driven Development with Coding Agents",
+    "section": "Fix the behavior and run the test again",
+    "text": "Fix the behavior and run the test again\nOnce the failing case is understood, ask the agent to make the smallest change that satisfies the existing contract. Run the focused tests again, then run the wider suite for checkout behavior. If a separate refactor would improve readability, perform it after the behavior is verified and rerun the tests. This is the red, green, refactor cycle applied to work with a coding agent. Simon Willison (2026)\nSeparating the steps gives the reviewer a clear record. The test reproduced the bug, the patch changed the outcome, and nearby behavior was checked. For bug fixes involving permissions, time zones, or concurrency, the most valuable contribution from the human reviewer is often choosing a test case that captures the real failure. The agent can help turn that case into fast, repeatable feedback."
   }
 ]

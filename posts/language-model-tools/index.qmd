@@ -1,0 +1,21 @@
+---
+title: "How Language Models Use Tools"
+description: "What happens when a language model asks an application to look something up or perform an action."
+author: "Christian Zeller"
+date: "2024-10-13"
+categories: [agentic AI]
+---
+
+A customer asks a bookseller whether a title is available for pickup today. An inventory system can answer that question. A language model can interpret the customer’s request and turn the inventory result into a useful reply. Tool use connects those two capabilities.
+
+## Follow one tool call
+
+The application tells the model which tools it may request and what arguments each takes. A stock lookup might require a book identifier and a shop location. If the customer provides a title shared by several books, the application or the model can ask for an author or edition before proceeding.
+
+Once the inputs are clear, the model produces a structured request for the stock lookup. The application validates the request, runs it, and returns a result such as two copies at the requested shop. The model uses that response to write the answer. A tool call can also lead to another lookup when the first result is incomplete. ReAct demonstrated an early version of this idea by interleaving model reasoning with actions and observations from an external environment. [Yao et al. (2023)](https://arxiv.org/abs/2210.03629)
+
+## Put checks where the action happens
+
+The inventory tool should accept known shop identifiers, check the requested book, and respond clearly when the inventory service is unavailable. The application can enforce those rules before executing a request. If the lookup times out, the assistant can acknowledge that availability is unknown and offer a retry. The error belongs in the conversation as an error, since guessing a stock count can send someone to the wrong store.
+
+Start with a read-only operation and define a few test cases. Include an ambiguous title, an empty result, and a temporary service error. For each, look at the requested tool, the submitted arguments, and the final reply together. A fluent response can hide a bad lookup. Inspecting all three parts shows whether the application actually answered the customer’s question.

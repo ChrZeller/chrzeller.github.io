@@ -1,0 +1,21 @@
+---
+title: "What a Policy Threshold Can Tell Us About Cause and Effect"
+description: "How a cutoff can identify a local treatment effect, illustrated by a small-business subsidy."
+author: "Christian Zeller"
+date: "2025-01-15"
+categories: [causal inference, analysis]
+---
+
+Imagine a training subsidy available to firms with fewer than 50 employees. Firms with 49 and 50 employees are close in size, but they face different eligibility rules. If firms are comparable near that cutoff, the change in eligibility creates a way to study the subsidy. This is the basic idea of a regression discontinuity design.
+
+## Look at what changes at the cutoff
+
+The running variable is the measure used to assign eligibility, here the recorded employee count. An analyst might plot training expenditure on the vertical axis and employee count on the horizontal axis, then estimate trends separately on the two sides. The discontinuity is the difference between the fitted outcomes at the eligibility boundary.
+
+If all eligible firms receive the subsidy and all ineligible firms go without it, this is a *sharp* design. An uptake rate that jumps but falls short of a full switch creates a *fuzzy* design. Dividing the outcome jump by the uptake jump can identify a local effect for firms whose participation responds to eligibility, under additional assumptions. An estimate near 50 employees describes firms around that threshold. A large employer can face a different cost structure and react differently. [Lee and Lemieux (2010)](https://www.aeaweb.org/articles?id=10.1257/jel.48.2.281)
+
+## Check the policy and the data together
+
+Find out exactly how the responsible agency counted employees and when firms learned the rule. Firms may be able to change their headcount or how they report it. Look for clustering on the eligible side and examine whether pre-policy characteristics jump at the same cutoff. Check if another policy also changes there. A second intervention can make the jump hard to attribute to the training subsidy alone.
+
+Exact employee counts are discrete, so inspect how many distinct values and firms you have close to the threshold. Compare estimates from sensible windows around the cutoff and show uncertainty. A small window buys comparability at the cost of information, and a large one relies more heavily on how you model the relationship with firm size.

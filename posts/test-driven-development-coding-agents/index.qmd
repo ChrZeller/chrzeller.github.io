@@ -1,0 +1,21 @@
+---
+title: "Test-Driven Development with Coding Agents"
+description: "How a failing test can give a coding agent a precise target for a change."
+author: "Christian Zeller"
+date: "2026-04-30"
+categories: [agentic engineering]
+---
+
+A checkout bug appears at a boundary. The shop offers free shipping for orders of €100 or more, but an order totaling exactly €100 still gets a shipping charge. This is a useful task for test-driven development because the expected behavior can be stated before anyone touches the implementation.
+
+## Make the first failure meaningful
+
+Ask the coding agent for a focused test that exercises the normal shipping calculation with a €100 subtotal. Run the test against the current code. In this example, a meaningful failure would show that the function returned a shipping charge where the test expected zero. A missing dependency or mismatched fixture also fails a test, but resolving that failure says nothing about the bug.
+
+Add a nearby case if it clarifies the rule. A subtotal of €99.99 should still incur the standard charge. Together, the two cases describe which side of the boundary each order belongs to. Review the assertions against the actual policy before changing the implementation.
+
+## Fix the behavior and run the test again
+
+Once the failing case is understood, ask the agent to make the smallest change that satisfies the existing contract. Run the focused tests again, then run the wider suite for checkout behavior. If a separate refactor would improve readability, perform it after the behavior is verified and rerun the tests. This is the red, green, refactor cycle applied to work with a coding agent. [Simon Willison (2026)](https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/)
+
+Separating the steps gives the reviewer a clear record. The test reproduced the bug, the patch changed the outcome, and nearby behavior was checked. For bug fixes involving permissions, time zones, or concurrency, the most valuable contribution from the human reviewer is often choosing a test case that captures the real failure. The agent can help turn that case into fast, repeatable feedback.

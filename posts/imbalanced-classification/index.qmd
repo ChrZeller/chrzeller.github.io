@@ -1,0 +1,26 @@
+---
+title: "Choosing Metrics for Imbalanced Classification"
+description: "A worked example of choosing classification metrics when positive cases are rare."
+author: "Christian Zeller"
+date: "2024-07-11"
+categories: [machine learning]
+---
+
+A team has 1,000 transactions to screen and knows that 20 of them were fraudulent. A system that labels every transaction as legitimate gets 98% accuracy. That number is compatible with finding zero cases for the investigators. To evaluate the system, start with the action it supports and the resources available to take that action.
+
+## Count the alerts and the cases found
+
+Suppose two alert thresholds produce the following results on the same set of transactions.
+
+| Rule | Alerts | Fraud found | Precision | Recall |
+|:-----|------:|------------:|----------:|-------:|
+| Higher threshold | 50 | 15 | 30% | 75% |
+| Lower threshold | 100 | 18 | 18% | 90% |
+
+**Precision** is the share of alerts that are genuine. **Recall** is the share of all genuine cases that the system catches. Lowering the threshold in this example finds three more fraud cases and requires 50 more reviews. If the team has capacity for 50 reviews, the first row is directly actionable. Top-50 precision is also a useful way to compare models when that capacity is fixed.
+
+## Compare what happens across thresholds
+
+A precision–recall curve shows how those two quantities move as the cutoff changes. For rare events, it draws attention to how many false alarms accompany the cases found. The positive rate is a useful reference. In this example, alerts chosen randomly would have an expected precision of about 2%, and that reference would change if fraud became more frequent. [Saito and Rehmsmeier (2015)](https://doi.org/10.1371/journal.pone.0118432)
+
+Set the cutoff using validation data that resembles the population the model will score. Measure the final operating point on a separate test period. If you oversample positive cases while training, report alert precision on an evaluation set that reflects real prevalence. The resulting comparison can answer a practical question for stakeholders. How many reviews will it take to find one more case?

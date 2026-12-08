@@ -1,0 +1,26 @@
+---
+title: "How to Measure a Policy’s Impact with Difference-in-Differences"
+description: "A two-city example of difference-in-differences and what it takes to interpret the estimate causally."
+author: "Christian Zeller"
+date: "2023-10-03"
+categories: [causal inference, analysis]
+---
+
+Imagine two cities tracking average bus travel times. One introduces a dedicated bus lane. The other keeps its existing road layout. The first city sees faster trips after the change, but traffic was easing across the region as well. How much improvement can we attribute to the bus lane?
+
+## Compare changes in both cities
+
+In this illustrative example, the city that adds the lane improves from 24 to 20 minutes. The comparison city improves from 22 to 21 minutes.
+
+| City | Before | After | Change |
+|:-----|-------:|------:|-------:|
+| With the new bus lane | 24 min | 20 min | −4 min |
+| Comparison city | 22 min | 21 min | −1 min |
+
+The difference-in-differences estimate is −4 minus −1, or **−3 minutes**. The comparison city’s one-minute improvement supplies an estimate of the change the treated city would have experienced without the lane. The cities can start at different levels. What matters for that calculation is how their travel times would have moved in the absence of the policy.
+
+## Ask whether the comparison holds up
+
+That condition is called *parallel trends*. Look at several months of pre-policy data and ask whether the two cities moved together. Similar pre-trends make the comparison more plausible while leaving open what would have happened afterward. Check the local context too. A fuel-price change that affects both cities similarly fits the design. A major road closure in just one city, starting with the pilot, could change the estimate. The comparison is also harder to interpret if displaced traffic affects the other city.
+
+For a real analysis, plot the two series and mark the intervention date. Examine the timing and size of any changes before the policy. If several cities adopt the lane at different times, keep track of which cities are valid comparisons for each adoption group. Treatment effects can evolve after adoption, and methods for staggered designs account for that. [Callaway and Sant’Anna (2021)](https://arxiv.org/abs/1803.09015)

@@ -1,0 +1,21 @@
+---
+title: "How to Detect Model Drift After Deployment"
+description: "What to monitor when production data changes and true outcomes arrive late."
+author: "Christian Zeller"
+date: "2025-07-22"
+categories: [machine learning]
+---
+
+A model predicts next-day delivery delays from warehouse workload, route, and carrier. It performs well in spring. By autumn the retailer has added a carrier and begun shipping to several new regions. A dashboard shows that average predicted delay risk has risen. What should the team investigate first?
+
+## Monitor the data and the outcome separately
+
+Input drift is a change in the distribution of the features the model sees. A new mix of carriers or a sudden increase in missing route values can be visible immediately. Model performance is measured against actual delivery outcomes, which arrive later. Changes in inputs can occur with stable performance. Performance can also deteriorate when the relationship between inputs and delays changes, even if the monitored feature distributions look familiar. [Rabanser, Günnemann and Lipton (2019)](https://proceedings.neurips.cc/paper_files/paper/2019/hash/846c260d715e5b854ffad5f70a516c88-Abstract.html)
+
+Use the early signals to guide investigation. Compare input distributions with an appropriate baseline, such as the same day of the week or the same seasonal period. Look at missing values and unseen categories. Break down the results by carrier and region, since an aggregate measure can obscure a problem in one delivery network.
+
+## Wait for complete outcomes before scoring
+
+Once labels arrive, compare delivery predictions with actual delays for shipments that have had time to finish. Including recently dispatched packages can bias the analysis toward shipments whose labels arrived early. Track calibration or an error metric that fits the decision the model supports. If a team manually intervenes on high-risk parcels, record those interventions so a change in routing policy can be distinguished from an ordinary change in demand.
+
+Choose a response based on the diagnosis. A renamed carrier code calls for a data pipeline fix. A stable business change that reduces predictive accuracy may call for retraining. The monitoring report should connect each signal to a question and identify who will answer it.

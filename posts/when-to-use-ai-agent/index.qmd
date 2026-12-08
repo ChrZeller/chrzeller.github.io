@@ -1,0 +1,21 @@
+---
+title: "When Does a Task Need an AI Agent?"
+description: "A practical way to decide when to give a model control over which step comes next."
+author: "Christian Zeller"
+date: "2025-04-19"
+categories: [agentic AI]
+---
+
+A business wants help processing supplier invoices. Some invoices follow a standard format and match a purchase order. Others refer to partial deliveries or arrive with mismatched line items. The two cases ask for different kinds of automation.
+
+## Identify what varies between cases
+
+A workflow can follow a fixed sequence for standard invoices. Extract the invoice fields, look up the purchase order, compare amounts, and send any mismatch to a reviewer. A language model can help extract the fields even when the sequence of steps is defined in code.
+
+An agent is useful when the next step depends on findings along the way. A discrepancy might lead it to inspect a delivery note, search for a credit memo, or gather evidence for a reviewer. In this example the agent can choose among read-only operations and produce a summary. Approval of a payment stays with the existing approval process. Anthropic describes workflows as systems with predefined paths and agents as systems where the model directs how to use tools as it works through a task. [Anthropic (2024)](https://www.anthropic.com/research/building-effective-agents)
+
+## Compare both approaches on the same cases
+
+Start with a batch of representative examples. Include straightforward matches, cases the reviewer can resolve from supporting documents, and cases where evidence is missing. Run the fixed workflow and the agent on the same examples. Compare the share sent to the correct reviewer, the quality of the supporting evidence, and the time a human spends resolving each case. Also record how many tool calls the agent uses and when it stops.
+
+A useful boundary is the moment an action would become hard to undo. Gathering evidence is easy to review, while approving or paying an invoice changes the business record. Give the agent a clear stopping condition, such as reaching the review decision with the available information or exhausting its allowed lookups. The test should show which exceptions benefit from choosing a path and which are already handled by a simple rule.

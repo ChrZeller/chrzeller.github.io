@@ -1,0 +1,21 @@
+---
+title: "How Causal Diagrams Help You Decide What to Control For"
+description: "Why confounders, mediators, and colliders call for different adjustment decisions."
+author: "Christian Zeller"
+date: "2024-04-08"
+categories: [causal inference]
+---
+
+Suppose you want to estimate how a job-training program affects earnings one year later. Your dataset includes prior education, employment after the program, and a flag for whether participants answered a follow-up survey. All three variables may be useful for prediction. A causal analysis asks a different question about each one. What process put it in the data?
+
+## Draw the arrows before choosing controls
+
+A causal diagram records assumptions about which variables can affect which others. In this example, prior education might influence both enrollment in the training program and future earnings. That creates a path from training back through education and on to earnings. Adjusting for education can block this path if education is measured and the rest of the adjustment set is appropriate. A single measured confounder rarely settles the entire design.
+
+Post-program employment comes later. The program can help participants find jobs, which can increase earnings. Employment is then a *mediator*. Adjusting for it blocks part of the very effect you may want to measure. If your target is the total effect, preserve that path. A direct effect requires its own definition and assumptions.
+
+## How a control can introduce bias
+
+Imagine that program participation makes people more likely to answer the survey. Higher earnings also make a reply more likely. Survey response now has two arrows pointing into it, forming a *collider*. Restricting the analysis to respondents can associate training and earnings through this selection process, even if the program itself has zero effect. A practical implication is to examine why outcomes are missing and whether another source, such as administrative earnings records, covers the eligible population more broadly. [Greenland, Pearl and Robins (1999)](https://pubmed.ncbi.nlm.nih.gov/9888278/)
+
+The diagram makes the assumptions visible. Start with the effect you want, add variables in time order, and label the arrows that are uncertain. A productive review question is which adjustment decision would change if one uncertain arrow pointed the other way.

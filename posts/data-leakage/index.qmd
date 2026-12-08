@@ -1,0 +1,21 @@
+---
+title: "How Data Leakage Inflates Model Performance"
+description: "How a field available in your dataset can give a model information it would lack in production."
+author: "Christian Zeller"
+date: "2023-07-01"
+categories: [machine learning]
+---
+
+A retailer wants to predict which online orders will be returned within 30 days. An analyst trains a model on historical orders and finds that one field is strikingly predictive. It records whether a return label was printed. The field is genuine, and it appears on the same row as the order. The problem is timing. At checkout, when the model would actually make its prediction, the customer has yet to request a return.
+
+## Start with the prediction time
+
+Data leakage happens when information from outside the intended prediction setting influences training or evaluation. An order amount is available at checkout. A later support message or a final refund status belongs to the future from that order’s point of view. A feature can also leak indirectly. A lifetime customer summary calculated at the end of the month may include purchases that happened after the order being scored. [Kaufman et al. (2012)](https://doi.org/10.1145/2382577.2382579)
+
+Write down when a prediction is made, what outcome it predicts, and when each input becomes known. For an order placed Tuesday afternoon, build customer totals from events observed by that point. A point-in-time join applies that cutoff separately to each row. Filtering every feature table at the end of the training period still exposes later events to earlier rows.
+
+## Keep the test data outside model fitting
+
+There is a second route for leakage. If you select features by looking at their relationship with the outcome in the full dataset, your held-out labels have already shaped the model. Fit the feature selector on the training data inside each cross-validation fold. Apply that fitted transformation to the validation rows. The same separation applies to preprocessing steps such as imputation and scaling. [Scikit-learn 1.2 documentation](https://scikit-learn.org/1.2/common_pitfalls.html#data-leakage)
+
+A useful final check is to reconstruct a small historical prediction by hand. Pick one order, move the clock back to checkout, and ask where every input would have come from. Then evaluate the pipeline on a later period that resembles deployment. If the score drops after removing a suspect field, the lower score is the one you can use to plan.

@@ -1,0 +1,23 @@
+---
+title: "Double Machine Learning for Causal Inference"
+description: "How residualization and cross-fitting put flexible prediction models to work in a causal analysis."
+author: "Christian Zeller"
+date: "2024-11-29"
+categories: [causal inference, machine learning]
+---
+
+Suppose you want to estimate how participating in a job-training program affects annual earnings. People who enroll may differ in age, education, work history, and prior earnings. Those characteristics may interact in ways a simple regression misses. Machine learning can help estimate their relationships with both participation and earnings. Double machine learning, often shortened to DML, uses those predictions to estimate a causal parameter under an explicit design. [Chernozhukov et al. (2018)](https://arxiv.org/abs/1608.00060)
+
+## Remove the part explained by observed characteristics
+
+Consider the partially linear version of DML. One model predicts earnings from characteristics measured before the program. A second predicts participation from those same characteristics. For each person, subtract the predicted earnings from actual earnings and the predicted participation probability from the participation indicator.
+
+These two residuals describe the parts of earnings and participation that the models could not predict from the controls. Regress the earnings residual on the participation residual to estimate the effect in the partially linear model. The estimating equation is *orthogonal*, which means small errors in the nuisance predictions have no first-order effect on the estimate under the method’s conditions. That property gives the prediction models room to be imperfect.
+
+## Use out-of-fold predictions
+
+Split the data into folds. Fit the two prediction models on the other folds and use them to predict for the held-out fold. Repeat until each person has both predictions from models fit without that person’s data. This is *cross-fitting*. In applications with dependence, such as a program assigned to entire schools, plan the splits and inference around that structure.
+
+## Keep the design in view
+
+The earnings example still needs a credible set of pre-treatment controls and enough overlap between participants and nonparticipants with similar characteristics. Motivation that affects both participation and earnings could remain an unmeasured confounder. An analyst should explain why the available controls make the comparison plausible, show where participation probabilities provide little overlap, and report an uncertainty interval with the estimate. That is the part of the analysis that tells readers what the number can support.

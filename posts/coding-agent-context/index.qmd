@@ -1,0 +1,23 @@
+---
+title: "Giving Coding Agents the Context They Need"
+description: "What to give a coding agent so it can work effectively inside a repository."
+author: "Christian Zeller"
+date: "2026-01-26"
+categories: [agentic engineering, agentic AI]
+---
+
+Imagine asking a coding agent to accept a new date format in a CSV importer. The request fits in one sentence, yet the repository may have two importers, several places to parse dates, and tests for input that existing customers still send. A useful task description gives the agent a way to find the relevant path and verify it.
+
+## Put stable instructions in the repository
+
+Keep repeatable setup steps close to the code. A short repository guide can point to the normal entry point, identify how to run a targeted test, and explain which files are generated. An AGENTS.md file is one convention for recording this information for coding agents. Treat it as documentation that someone on the team can verify. A stale test command can be worse than an absent one because it gives the agent false confidence. [AGENTS.md format](https://agents.md/)
+
+## Give the task a concrete example
+
+A useful brief could say that the import must accept dates in YYYY-MM-DD format, support existing DD.MM.YYYY inputs, and keep rejecting ambiguous strings such as 03/04/26. It can name a representative CSV fixture and point to the existing parser. The acceptance criteria define what the behavior should be, while the repository guide explains how to work on it.
+
+Ask the agent to read the importer and its closest tests before deciding where to edit. Starting from the behavior’s public entry point helps prevent a patch that fixes a helper but leaves real imports broken. It also gives the agent a chance to discover an existing parser that should be reused.
+
+## Ask for evidence from the repo
+
+A good handoff includes the files changed, the tests run, and any case the agent could only reason about. Ask for the actual test command. A report that says “tests pass” is hard to interpret if it refers to a different suite or a fixture that avoids the normal import path. The smaller the brief, the more each detail should help the agent locate, implement, or verify the change.

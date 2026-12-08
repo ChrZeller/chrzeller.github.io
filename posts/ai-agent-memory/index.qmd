@@ -1,0 +1,21 @@
+---
+title: "What Should an AI Agent Remember?"
+description: "How to decide what an agent should store, retrieve, update, and forget."
+author: "Christian Zeller"
+date: "2025-10-24"
+categories: [agentic AI]
+---
+
+A meeting assistant is helping to arrange a weekly call. In the current conversation, someone suggests Tuesday at 10. From an earlier conversation, the assistant knows that the organizer usually prefers mornings. It also has access to a calendar. Each source helps answer a different question, and each needs its own rules for how long it stays useful.
+
+## Separate working context from durable information
+
+Working context contains the current request, candidate times, and results from recent tool calls. The candidate time belongs to this task. A durable preference, such as a recurring preference for morning calls, can help future tasks if it was explicitly given and recorded with the right scope. An old calendar result is a snapshot. Check the calendar again when someone asks about current availability.
+
+An agent can also retrieve selected past records. Give each record a source and a date. A search result from a calendar and a remembered preference carry different kinds of evidence. Park and colleagues used a memory system with retrieval in their simulated agents, illustrating how selected past observations can influence later behavior. [Park et al. (2023)](https://arxiv.org/abs/2304.03442)
+
+## Design for correction as well as recall
+
+Consider what should happen when the organizer says to switch to afternoons. Update the stored preference and make sure older conflicting records lose priority. If the change applies only to next week, the long-term preference can remain valid. Give users a way to inspect and remove what the assistant has saved. Keep temporary tool results tied to the task where they were gathered.
+
+A practical test set includes a new preference, a correction, a one-time exception, and a request where the preference belongs to someone else. The last case matters because one person’s availability says little about another’s. For each test, check what the system stored, what it retrieved, and how the response used it. Good memory helps an agent bring the right fact into the right task and recognize when it needs fresh evidence.
