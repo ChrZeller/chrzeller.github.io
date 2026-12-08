@@ -1,6 +1,6 @@
 ---
 title: "About me"
-image: photo1.png
+image: profile-portrait.jpg
 about:
   template: trestles
   image-shape: round
