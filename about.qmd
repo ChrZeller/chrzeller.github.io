@@ -56,7 +56,7 @@ I'm a Data Scientist from Munich with expertise in machine learning and predicti
 
 ### Fraud Analyst
 
-*03/11—11/13*
+**Sparkassen-Finanzgruppe** · *03/11—11/13*
 
 - Developed and deployed multivariate predictive models reducing fraud losses.
 - Produced visualizations to communicate complex data patterns.
