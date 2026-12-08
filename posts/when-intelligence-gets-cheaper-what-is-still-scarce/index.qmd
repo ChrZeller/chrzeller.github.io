@@ -1,0 +1,23 @@
+---
+title: "When Intelligence Gets Cheaper, What Is Still Scarce?"
+description: "Séb Krier’s resource framing applied to an everyday workflow where drafting gets faster and review remains scarce."
+author: "Christian Zeller"
+date: "2026-12-08"
+categories: [agentic AI, analysis]
+---
+
+A retailer uses AI to prepare warranty claims for review. Each file needs a purchase record, a description of the defect, and the applicable policy. Imagine that the team used to assemble 40 files a day and can now assemble 120. Reviewers can still resolve about 30 a day. Customers keep waiting, even though a large part of the work has become cheaper.
+
+Séb Krier’s September post on X describes why he finds it useful to think of AI as a resource that people can shape through design. His paper *Intelligence as a Resource* develops that idea around systems made of services with specific tasks. The warranty example is an application of that framing. How should the organization allocate cheap preparation and limited expert attention? [Krier on X](https://x.com/sebkrier/status/2098677020402004352) · [Intelligence as a Resource](https://arxiv.org/abs/2612.04545v2)
+
+## Find the step that limits the whole process
+
+At first, the business might measure the time it takes to assemble a claim file. That tells it whether AI made one task faster. For the customer, the useful measures are how long it takes to get a decision and how often the team has to reopen the case.
+
+Review can be slow for several reasons. Staff may have to reconstruct where each fact came from. They may wait for a repair shop to confirm evidence. They may need to decide how a policy applies to an unusual defect. Those are different constraints, and each benefits from a different kind of support.
+
+## Make the handoff easier to review
+
+Try changing what the preparation step produces. Give the reviewer the relevant receipt line, a link to the applicable policy section, and a short list of missing evidence. Route files that need specialist judgment to the people equipped to handle them. This uses the same AI capability to reduce time for the constrained step. If reviewers can resolve more cases with the same error rate, the extra capacity reaches customers.
+
+Track completed claims per week, review time, and the share reopened after a decision. A rise in prepared drafts is useful information, but the improvement people experience shows up in those downstream measures. Every workflow has a limit somewhere. Cheaper intelligence changes where it is worth looking.

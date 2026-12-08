@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/when-intelligence-gets-cheaper-what-is-still-scarce/index.html",
       "/posts/tabular-foundation-models/index.html",
       "/posts/reviewing-coding-agent-pull-requests/index.html",
       "/posts/test-driven-development-coding-agents/index.html",
