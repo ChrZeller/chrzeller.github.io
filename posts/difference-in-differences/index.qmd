@@ -4,6 +4,8 @@ description: "A two-city example of difference-in-differences and what it takes 
 author: "Christian Zeller"
 date: "2023-10-03"
 categories: [causal inference, analysis]
+image: "thumbnail.jpg"
+image-alt: "Two trend lines diverge after a vertical intervention marker"
 ---
 
 Imagine two cities tracking average bus travel times. One introduces a dedicated bus lane. The other keeps its existing road layout. The first city sees faster trips after the change, but traffic was easing across the region as well. How much improvement can we attribute to the bus lane?

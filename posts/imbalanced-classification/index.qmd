@@ -4,6 +4,8 @@ description: "A worked example of choosing classification metrics when positive 
 author: "Christian Zeller"
 date: "2024-07-11"
 categories: [machine learning]
+image: "thumbnail.jpg"
+image-alt: "A few orange tiles stand out in a grid of dark blue tiles"
 ---
 
 A team has 1,000 transactions to screen and knows that 20 of them were fraudulent. A system that labels every transaction as legitimate gets 98% accuracy. That number is compatible with finding zero cases for the investigators. To evaluate the system, start with the action it supports and the resources available to take that action.

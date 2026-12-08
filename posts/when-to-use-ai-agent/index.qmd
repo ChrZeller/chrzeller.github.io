@@ -4,6 +4,8 @@ description: "A practical way to decide when to give a model control over which 
 author: "Christian Zeller"
 date: "2025-04-19"
 categories: [agentic AI]
+image: "thumbnail.jpg"
+image-alt: "A person compares invoice paperwork and marks a checklist"
 ---
 
 A business wants help processing supplier invoices. Some invoices follow a standard format and match a purchase order. Others refer to partial deliveries or arrive with mismatched line items. The two cases ask for different kinds of automation.

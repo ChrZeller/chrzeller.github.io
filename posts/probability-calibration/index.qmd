@@ -4,6 +4,8 @@ description: "How to check whether a predicted probability corresponds to an obs
 author: "Christian Zeller"
 date: "2024-01-05"
 categories: [machine learning]
+image: "thumbnail.jpg"
+image-alt: "A yellow umbrella in front of a rain-streaked window"
 ---
 
 A support team scores incoming requests by their chance of missing a service deadline. Two models rank the urgent requests in nearly the same order. Yet one assigns a probability of 80% to many requests the other puts around 50%. That difference matters if staffing decisions depend on the predicted number of late requests.

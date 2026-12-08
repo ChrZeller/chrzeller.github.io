@@ -4,6 +4,8 @@ description: "What happens when a language model asks an application to look som
 author: "Christian Zeller"
 date: "2024-10-13"
 categories: [agentic AI]
+image: "thumbnail.jpg"
+image-alt: "An open tool case with calipers, a wrench, and a glowing data tile"
 ---
 
 A customer asks a bookseller whether a title is available for pickup today. An inventory system can answer that question. A language model can interpret the customer’s request and turn the inventory result into a useful reply. Tool use connects those two capabilities.

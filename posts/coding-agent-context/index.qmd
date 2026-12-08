@@ -4,6 +4,8 @@ description: "What to give a coding agent so it can work effectively inside a re
 author: "Christian Zeller"
 date: "2026-01-26"
 categories: [agentic engineering, agentic AI]
+image: "thumbnail.jpg"
+image-alt: "Three blank cards and a green gear beside a laptop"
 ---
 
 Imagine asking a coding agent to accept a new date format in a CSV importer. The request fits in one sentence, yet the repository may have two importers, several places to parse dates, and tests for input that existing customers still send. A useful task description gives the agent a way to find the relevant path and verify it.

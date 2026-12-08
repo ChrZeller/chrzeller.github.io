@@ -4,6 +4,8 @@ description: "How a field available in your dataset can give a model information
 author: "Christian Zeller"
 date: "2023-07-01"
 categories: [machine learning]
+image: "thumbnail.jpg"
+image-alt: "One orange tile bridges a divider between two grids of blue and cream tiles"
 ---
 
 A retailer wants to predict which online orders will be returned within 30 days. An analyst trains a model on historical orders and finds that one field is strikingly predictive. It records whether a return label was printed. The field is genuine, and it appears on the same row as the order. The problem is timing. At checkout, when the model would actually make its prediction, the customer has yet to request a return.

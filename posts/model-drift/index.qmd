@@ -4,6 +4,8 @@ description: "What to monitor when production data changes and true outcomes arr
 author: "Christian Zeller"
 date: "2025-07-22"
 categories: [machine learning]
+image: "thumbnail.jpg"
+image-alt: "The same warehouse loading area in green and snowy conditions"
 ---
 
 A model predicts next-day delivery delays from warehouse workload, route, and carrier. It performs well in spring. By autumn the retailer has added a carrier and begun shipping to several new regions. A dashboard shows that average predicted delay risk has risen. What should the team investigate first?

@@ -4,6 +4,8 @@ description: "How a cutoff can identify a local treatment effect, illustrated by
 author: "Christian Zeller"
 date: "2025-01-15"
 categories: [causal inference, analysis]
+image: "thumbnail.jpg"
+image-alt: "Two factory models sit on opposite sides of a yellow threshold line"
 ---
 
 Imagine a training subsidy available to firms with fewer than 50 employees. Firms with 49 and 50 employees are close in size, but they face different eligibility rules. If firms are comparable near that cutoff, the change in eligibility creates a way to study the subsidy. This is the basic idea of a regression discontinuity design.

@@ -4,6 +4,8 @@ description: "How to review an agent-authored pull request using the issue, the 
 author: "Christian Zeller"
 date: "2026-08-02"
 categories: [agentic engineering]
+image: "thumbnail.jpg"
+image-alt: "A magnifying glass over red and green changes on printed pages"
 ---
 
 A coding agent opens a pull request to prevent duplicate order-confirmation emails. The summary sounds plausible and the automated checks are green. Before merging, a reviewer still needs to know what happens when the same order event arrives twice or when a worker restarts partway through processing it.

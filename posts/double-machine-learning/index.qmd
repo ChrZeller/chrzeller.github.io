@@ -4,6 +4,8 @@ description: "How residualization and cross-fitting put flexible prediction mode
 author: "Christian Zeller"
 date: "2024-11-29"
 categories: [causal inference, machine learning]
+image: "thumbnail.jpg"
+image-alt: "Work gloves, a notebook, coins, and two stacks of data cards"
 ---
 
 Suppose you want to estimate how participating in a job-training program affects annual earnings. People who enroll may differ in age, education, work history, and prior earnings. Those characteristics may interact in ways a simple regression misses. Machine learning can help estimate their relationships with both participation and earnings. Double machine learning, often shortened to DML, uses those predictions to estimate a causal parameter under an explicit design. [Chernozhukov et al. (2018)](https://arxiv.org/abs/1608.00060)

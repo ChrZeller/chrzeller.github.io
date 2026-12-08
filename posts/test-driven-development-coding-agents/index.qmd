@@ -4,6 +4,8 @@ description: "How a failing test can give a coding agent a precise target for a 
 author: "Christian Zeller"
 date: "2026-04-30"
 categories: [agentic engineering]
+image: "thumbnail.jpg"
+image-alt: "Red and green test lights followed by a metal gear"
 ---
 
 A checkout bug appears at a boundary. The shop offers free shipping for orders of €100 or more, but an order totaling exactly €100 still gets a shipping charge. This is a useful task for test-driven development because the expected behavior can be stated before anyone touches the implementation.

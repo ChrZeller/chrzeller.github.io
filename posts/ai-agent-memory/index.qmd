@@ -4,6 +4,8 @@ description: "How to decide what an agent should store, retrieve, update, and fo
 author: "Christian Zeller"
 date: "2025-10-24"
 categories: [agentic AI]
+image: "thumbnail.jpg"
+image-alt: "An open blue drawer filled with index cards"
 ---
 
 A meeting assistant is helping to arrange a weekly call. In the current conversation, someone suggests Tuesday at 10. From an earlier conversation, the assistant knows that the organizer usually prefers mornings. It also has access to a calendar. Each source helps answer a different question, and each needs its own rules for how long it stays useful.

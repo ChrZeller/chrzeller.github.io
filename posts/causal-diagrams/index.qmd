@@ -4,6 +4,8 @@ description: "Why confounders, mediators, and colliders call for different adjus
 author: "Christian Zeller"
 date: "2024-04-08"
 categories: [causal inference]
+image: "thumbnail.jpg"
+image-alt: "A teal disk points to two coral disks in a simple causal diagram"
 ---
 
 Suppose you want to estimate how a job-training program affects earnings one year later. Your dataset includes prior education, employment after the program, and a flag for whether participants answered a follow-up survey. All three variables may be useful for prediction. A causal analysis asks a different question about each one. What process put it in the data?
